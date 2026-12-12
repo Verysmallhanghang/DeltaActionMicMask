@@ -2,11 +2,6 @@
   "name": "DeltaActionMicMask",
   "author": "Verysmallhanghang",
   "pitch": {
-    "fcpe": {
-      "url": "base/fcpe_q8.onnx",
-      "license": "MIT",
-      "licenseFile": "base/LICENSE-FCPE.txt"
-    },
     "rmvpe": {
       "url": "base/rmvpe_q8.onnx"
     }
