@@ -1,9 +1,6 @@
 {
   "name": "DeltaActionMicMask",
   "author": "Verysmallhanghang",
-  "pitch": {
-    "rmvpe": { "url": "base/rmvpe_q8.onnx" }
-  },
   "models": [
     {
       "id": "bite",
@@ -17,8 +14,8 @@
         }
       ],
       "preview": {
-        "male": { "url": "previews/bite/male.m4a", "sha256": "test", "size": 1, "duration": 10.0, "pitch": 12 },
-        "female": { "url": "previews/bite/female.m4a", "sha256": "test", "size": 1, "duration": 10.0, "pitch": 0 }
+        "male": { "url": "previews/bite/male.m4a", "sha256": "test", "size": 100, "duration": 10.0, "pitch": 12 },
+        "female": { "url": "previews/bite/female.m4a", "sha256": "test", "size": 100, "duration": 10.0, "pitch": 0 }
       }
     }
   ]
