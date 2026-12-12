@@ -2,9 +2,7 @@
   "name": "DeltaActionMicMask",
   "author": "Verysmallhanghang",
   "pitch": {
-    "rmvpe": {
-      "url": "base/rmvpe_q8.onnx"
-    }
+    "rmvpe": { "url": "base/rmvpe_q8.onnx" }
   },
   "models": [
     {
@@ -16,30 +14,12 @@
           "url": "models/bite/bite_stream_qdq.onnx",
           "sha256": "d7b179de722420a02c5e3339a072d20f99283826031602d4b75600d6d9e59e49",
           "size": 110200948
-        },
-        {
-          "url": "models/bite/bite_stream_b50_qdq.onnx",
-          "sha256": "d7b179de722420a02c5e3339a072d20f99283826031602d4b75600d6d9e59e49",
-          "size": 110200948
         }
-      ]
-    },
-    {
-      "id": "fengyi",
-      "name": "蜂医",
-      "gender": "female",
-      "files": [
-        {
-          "url": "models/fengyi/fengyi_stream_qdq.onnx",
-          "sha256": "12832ab885d6ec2f5952be37bd7e6aa35e6fc500afe9254d063f8b4c339750ba",
-          "size": 110200948
-        },
-        {
-          "url": "models/fengyi/fengyi_stream_b50_qdq.onnx",
-          "sha256": "12832ab885d6ec2f5952be37bd7e6aa35e6fc500afe9254d063f8b4c339750ba",
-          "size": 110200948
-        }
-      ]
+      ],
+      "preview": {
+        "male": { "url": "previews/bite/male.m4a", "sha256": "test", "size": 1, "duration": 10.0, "pitch": 12 },
+        "female": { "url": "previews/bite/female.m4a", "sha256": "test", "size": 1, "duration": 10.0, "pitch": 0 }
+      }
     }
   ]
 }
