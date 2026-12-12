@@ -1,4 +1,7 @@
 {
+  "name": "DeltaActionMicMask",
+  "author": "Verysmallhanghang",
+  "version": 1,
   "models": [
     {
       "id": "bite",
