@@ -1,7 +1,7 @@
 {
   "name": "DeltaActionMicMask",
   "author": "Verysmallhanghang",
-  "version": 1,
+  "desc": "社区维护的 MicMask 音色仓库",
   "models": [
     {
       "id": "bite",
