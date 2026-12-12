@@ -12,13 +12,13 @@
       "files": [
         {
           "name": "bite_stream_qdq.onnx",
-          "url": "models/bite/bite_stream_qdq.onnx",
+          "url": "https://media.githubusercontent.com/media/Verysmallhanghang/DeltaActionMicMask/main/models/bite/bite_stream_qdq.onnx",
           "sha256": "d7b179de722420a02c5e3339a072d20f99283826031602d4b75600d6d9e59e49",
           "size": 110200948
         },
         {
           "name": "bite_stream_b50_qdq.onnx",
-          "url": "models/bite/bite_stream_b50_qdq.onnx",
+          "url": "https://media.githubusercontent.com/media/Verysmallhanghang/DeltaActionMicMask/main/models/bite/bite_stream_b50_qdq.onnx",
           "sha256": "d7b179de722420a02c5e3339a072d20f99283826031602d4b75600d6d9e59e49",
           "size": 110200948
         }
@@ -34,13 +34,13 @@
       "files": [
         {
           "name": "fengyi_stream_qdq.onnx",
-          "url": "models/fengyi/fengyi_stream_qdq.onnx",
+          "url": "https://media.githubusercontent.com/media/Verysmallhanghang/DeltaActionMicMask/main/models/fengyi/fengyi_stream_qdq.onnx",
           "sha256": "12832ab885d6ec2f5952be37bd7e6aa35e6fc500afe9254d063f8b4c339750ba",
           "size": 110200948
         },
         {
           "name": "fengyi_stream_b50_qdq.onnx",
-          "url": "models/fengyi/fengyi_stream_b50_qdq.onnx",
+          "url": "https://media.githubusercontent.com/media/Verysmallhanghang/DeltaActionMicMask/main/models/fengyi/fengyi_stream_b50_qdq.onnx",
           "sha256": "12832ab885d6ec2f5952be37bd7e6aa35e6fc500afe9254d063f8b4c339750ba",
           "size": 110200948
         }
