@@ -1,6 +1,30 @@
 {
   "models": [
     {
+      "id": "bite",
+      "name": "比特",
+      "gender": "female",
+      "files": [
+        {
+          "url": "models/bite/bite_raw.onnx",
+          "sha256": "d7b179de722420a02c5e3339a072d20f99283826031602d4b75600d6d9e59e49",
+          "size": 110200948
+        }
+      ]
+    },
+    {
+      "id": "fengyi",
+      "name": "蜂医",
+      "gender": "female",
+      "files": [
+        {
+          "url": "models/fengyi/fengyi_raw.onnx",
+          "sha256": "12832ab885d6ec2f5952be37bd7e6aa35e6fc500afe9254d063f8b4c339750ba",
+          "size": 110200948
+        }
+      ]
+    },
+    {
       "id": "yiyu",
       "name": "蜂医",
       "gender": "female",
